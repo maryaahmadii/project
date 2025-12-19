@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Dancing+Script:wght@600&family=Inconsolata:wght@200..900&family=Indie+Flower&family=Jost:ital,wght@0,100..900;1,100..900&family=Licorice&family=Momo+Signature&family=Pacifico&family=Permanent+Marker&family=Playwrite+NO:wght@100..400&family=Playwrite+US+Trad+Guides&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              caveat: ["Caveat", "cursive"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="bg-white-400 h-auto">
+      <div class="flex items-center">
+        <div class="flex text-center items-center">
+          <img
+            class="w-[70%] h-[15vh]"
+            src="pictures/logo-removebg-preview (2).png"
+            alt=""
+          />
+          <p
+            class="font-caveat font-bold text-2xl text-[#6FAE3A] -ml-[34%] -mt-[4vh]"
+          >
+            Critrus
+          </p>
+        </div>
+        <div
+          class="hidden sm:flex justify-center items-center ml-[25%] w-full bg-[#0000]"
+        >
+          <a
+            class="ml-[2%] text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+            href=""
+            >Pritnig</a
+          >
+          <a
+            class="ml-[2%] text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+            href=""
+            >Product</a
+          >
+          <a
+            class="ml-[2%] text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+            href=""
+            >AboutUs</a
+          >
+          <a
+            class="ml-[2%] text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+            href=""
+            >Center</a
+          >
+          <a
+            class="ml-[2%] text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+            href=""
+            >Community</a
+          >
+          <button class="bg-[#6FAE3A] w-[15%] p-3 rounded-3xl ml-[35%]">
+            Get Started
+          </button>
+        </div>
+        <button onclick="toggleMenu()" class="flex sm:hidden ml-[45%]">
+          <i class="fa-solid fa-list text-[#6FAE3A]"></i>
+        </button>
+      </div>
+      <div id="mydiv" class="hidden sm:hidden justify-center text-center p-2">
+        <a
+          class="block text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+          href=""
+          >Pritnig</a
+        >
+        <a
+          class="block text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+          href=""
+          >Product</a
+        >
+        <a
+          class="block text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+          href=""
+          >AboutUs</a
+        >
+        <a
+          class="block text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+          href=""
+          >Center</a
+        >
+        <a
+          class="block text-[#000] hover:text-[#6FAE3A] transition duration-300 ease-in-out"
+          href=""
+          >Community</a
+        >
+      </div>
+    </nav>
+    <!-- page One -->
+    <div
+      class="w-full flex flex-col sm:flex sm:flex-row h-auto sm:h-[85vh] bg-white-400"
+    >
+      <div
+        class="w-full sm:w-[50%] h-auto sm:h-[85vh] sm:p-10 p-8 text-center sm:pt-[20vh] pt-[10vh]"
+      >
+        <h2 class="font-caveat font-bold sm:text-6xl text-4xl">
+          Bring everyone Together to Build Better Products
+        </h2>
+        <p class="text-gray-400 mt-[2vh]">
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          Reprehenderit cumque voluptatum eos temporibus, nisi quis, sint
+          aliquid facilis quos provident dolor quibusdam veritatis iure alias
+          veniam dignissimos, ipsa voluptates inventore.
+        </p>
+        <button
+          class="bg-[#6FAE3A] w-[45%] sm:w-[27%] p-3 mt-[7vh] rounded-3xl"
+        >
+          Get Started
+        </button>
+      </div>
+      <div class="w-full h-auto p-5 sm:w-[50%] sm:h-[85vh]">
+        <img
+          class="rounded-3xl w-[100%] h-[80vh]"
+          src="pictures/pic.jpg"
+          alt=""
+        />
+      </div>
+    </div>
+    <!-- page Two -->
+    <div
+      class="flex flex-col sm:flex sm:flex-row h-auto sm:h-[100vh] bg-white-400"
+    >
+      <div
+        class="w-full p-10 sm:w-[50%] h-auto sm:h-[100vh] bg-white-400 text-center"
+      >
+        <h3 class="font-caveat font-bold sm:text-6xl text-4xl sm:pt-[15vh] p-4">
+          What's Different about Manage?
+        </h3>
+        <p class="text-gray-400 mt-[4vh] text-sm sm:text-lg">
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ducimus
+          reiciendis deleniti sit officia, laudantium ut repellat beatae fugit
+          nemo cum, totam nam inventore obcaecati animi corporis facilis soluta,
+          eum illum. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Impedit inventore possimus ab reiciendis rerum vero, explicabo esse
+          doloremque magnam adipisci ea error exercitationem labore sunt culpa
+          quas! Suscipit, eius minus.
+        </p>
+      </div>
+      <div
+        class="w-full sm:w-[50%] h-auto sm:h-[100vh] flex flex-col sm:flex sm:p-[6%] p-[5vh] align-center"
+      >
+        <div class="flex">
+          <pre class="bg-[#6FAE3A] p-1 rounded-3xl w-14 text-center h-8">
+01</pre
+          >
+          <h4 class="font-caveat font-bold text-2xl inline">
+            Track Company-wide Progress
+          </h4>
+        </div>
+        <p class="block sm:ml-[13%] ml-[19%] text-sm sm:text-lg">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolores et
+          nihil ut ratione accusantium rem quam nobis id, repudiandae unde. Eos,
+          consectetur iste
+        </p>
+        <div class="flex mt-[8vh]">
+          <pre class="bg-[#6FAE3A] p-1 rounded-3xl w-14 text-center h-8">
+02</pre
+          >
+          <h4 class="font-caveat font-bold text-2xl inline">
+            Advanced Build in Report
+          </h4>
+        </div>
+        <p class="block sm:ml-[13%] ml-[19%] text-sm sm:text-lg">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolores et
+          nihil ut ratione accusantium rem quam nobis id, repudiandae unde. Eos,
+        </p>
+        <div class="flex mt-[8vh]">
+          <pre class="bg-[#6FAE3A] p-1 rounded-3xl w-14 text-center h-8">
+03</pre
+          >
+          <h4 class="font-caveat font-bold text-2xl inline">
+            Everything you Need in One Place
+          </h4>
+        </div>
+        <p class="block sm:ml-[13%] ml-[19%] text-sm sm:text-lg">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolores et
+          nihil ut ratione accusantium rem quam nobis id, repudiandae unde. Eos,
+        </p>
+      </div>
+    </div>
+    <!-- page Three -->
+    <div
+      class="p-5 flex flex-col sm:flex sm:flex-row justify-center items-center w-full sm:w-[100%] h-auto sm:h-[100vh] bg-white-400"
+    >
+      <div
+        class="w-full sm:w-[30%] h-auto sm:h-[60vh] bg-gray-300 rounded-3xl mt-[10vh] sm:mt-0 text-center p-3"
+      >
+        <img
+          class="sm:w-[30%] w-[35%] sm:h-[20vh] h-[15vh] rounded-3xl ml-[35%] -mt-[10vh]"
+          src="pictures/first-client.jpg"
+          alt=""
+        />
+        <h5 class="mt-[3vh] text-4xl font-caveat font-bold">Aria Asu</h5>
+        <p class="pt-[3vh] text-gray-600">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe fugit
+          cumque earum porro, deserunt dolores totam aliquam a quis explicabo
+          aspernatur? Suscipit optio totam aperiam accusamus molestiae nostrum,
+          harum quibusdam?
+        </p>
+      </div>
+      <div
+        class="mt-[10vh] sm:mt-0 w-full ml-2 sm:w-[30%] h-auto sm:h-[60vh] bg-gray-300 rounded-3xl text-center p-3"
+      >
+        <img
+          class="sm:w-[30%] w-[35%] sm:h-[20vh] h-15vh rounded-3xl ml-[35%] -mt-[10vh]"
+          src="pictures/second-client.jpg"
+          alt=""
+        />
+        <h5 class="mt-[3vh] text-4xl font-caveat font-bold">Ali Brawo</h5>
+        <p class="sm:pt-[6vh] pt-[3vh] text-gray-600">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe fugit
+          cumque earum \s explicabo aspernatur? Suscipit optio totam aperiam
+          accusamus molestiae nostrum, harum quibusdam?
+        </p>
+      </div>
+      <div
+        class="mt-[10vh] sm:mt-0 w-full ml-2 sm:w-[30%] h-auto sm:h-[60vh] bg-gray-300 rounded-3xl text-center p-3"
+      >
+        <img
+          class="sm:w-[30%] w-[35%] sm:h-[20vh] h-[15vh] rounded-3xl ml-[35%] -mt-[10vh]"
+          src="pictures/third-client.jpg"
+          alt=""
+        />
+        <h5 class="mt-[3vh] text-4xl font-caveat font-bold">Roya Mh</h5>
+        <p class="sm:pt-[7vh] pt-[3vh] text-gray-600">
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Saepe fugit
+          cumque earum porro, deserunt dolores totam aliquam a quis explicabo s
+          totam aliquam a quis explicabo
+        </p>
+      </div>
+    </div>
+    <!-- footer -->
+    <div
+      class="w-[100%] sm:w-[100%] h-auto sm:h-auto p-4 bg-[#6FAE3A] flex flex-col sm:flex items-center sm:flex-row"
+    >
+      <p class="font-bold text-gray-200">Simplify how yout team works today</p>
+      <button
+        class="sm:ml-[65%] ml-[0] mt-2 sm:mt-0 sm:w-[10%] bg-gray-200 rounded-3xl p-2 text-[#6FAE3A]"
+      >
+        Get Started
+      </button>
+    </div>
+    <div
+      class="flex flex-col sm:flex sm:flex-row w-[100%] sm:w-[100%] h-auto sm:h-auto p-7 bg-gray-700"
+    >
+      <div class="flex flex-row sm:flex sm:flex-col">
+        <div>
+          <img
+            class="sm:w-[70%] sm:h-[15vh] w-[80%] h-[15vh]"
+            src="pictures/logo-removebg-preview (2).png"
+            alt=""
+          />
+          <p
+            class="font-caveat font-bold text-2xl text-[#6FAE3A] sm:ml-[35%] sm:-mt-[12vh] ml-[40%] -mt-[12vh]"
+          >
+            Critrus
+          </p>
+        </div>
+        <div class="flex mt-7 sm:ml-3 ml-[20%]">
+          <a href=""
+            ><i
+              class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-2xl text-gray-200 fa-brands fa-facebook"
+            ></i
+          ></a>
+          <a href=""
+            ><i
+              class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-2xl text-gray-200 fa-brands fa-instagram"
+            ></i
+          ></a>
+          <a href=""
+            ><i
+              class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-2xl text-gray-200 fa-brands fa-twitter"
+            ></i
+          ></a>
+        </div>
+      </div>
+      <div class="flex flex-row sm:flex sm:flex-row ml- sm:ml-[30%] sm:w-50%">
+        <div class="sm:ml-[30%] ml-5 items-center mt-5 sm:mt-0">
+          <a
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            href=""
+            >Home</a
+          >
+          <a
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            href=""
+            >Pring</a
+          >
+          <a
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            href=""
+            >Product</a
+          >
+          <a
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            href=""
+            >About</a
+          >
+        </div>
+        <div class="sm:ml-[10%] ml-[30%] sm:mt-0 mt-5">
+          <a
+            href=""
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            >Commt</a
+          >
+          <a
+            href=""
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            >Community</a
+          >
+          <a
+            href=""
+            class="transition duration-300 ease-in-out hover:text-[#6FAE3A] text-gray-200 block mt-2"
+            >Privacy Policy</a
+          >
+        </div>
+      </div>
+      <div class="sm:ml-[20%] sm:mt-[6vh] ml:3 mt-[6vh]">
+        <form action="">
+          <label for="">
+            <input
+              class="p-3 rounded-3xl"
+              type="email"
+              placeholder="Enter Your Mail"
+            />
+            <input class="bg-[#6FAE3A] rounded-3xl p-3" type="submit" />
+          </label>
+        </form>
+      </div>
+    </div>
+    <div
+      class="flex sm:flex sm:flex-row flex-col bg-gray-700 w-full h-auto p-3 items-center"
+    >
+      <div class="flex">
+        <i class="text-gray-200 fa-solid fa-copyright"></i>
+        <a href="" class="text-gray-200">Your Site Name</a>
+        <p class="text-gray-200">,All Right Reserved</p>
+      </div>
+      <div class="flex sm:ml-[59%]">
+        <p class="text-gray-200">
+          Designed With <i class="text-gray-200 fa-solid fa-heart"></i>
+        </p>
+        <p class="text-gray-200">by MARYA</p>
+      </div>
+    </div>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("mydiv").classList.toggle("hidden");
+      }
+    </script>
+  </body>
+</html>
